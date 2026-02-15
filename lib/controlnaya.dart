@@ -126,14 +126,14 @@ class _HomePageState extends State<HomePage> {
         color: Colors.white,
         borderRadius: BorderRadius.circular(12),
         border: Border.all(color: Colors.grey.shade300),
-      ),
-      child: Row(
-        children: [
-          Container(
-            width: 70,
-            height: 90,
-            decoration: BoxDecoration(
-              color: Colors.grey.shade200,
+        ),
+        child: Row(
+          children: [
+            Container(
+              width: 70,
+              height: 90,
+              decoration: BoxDecoration(
+                color: Colors.grey.shade200,
               borderRadius: BorderRadius.circular(10),
             ),
             child: Image.network(
